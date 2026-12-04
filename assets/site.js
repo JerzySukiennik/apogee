@@ -400,7 +400,7 @@
   demo('vault', el => {
     const email = $('[data-email]', el), pass = $('[data-pass]', el), pop = $('[data-pop]', el), gen = $('[data-gen]', el);
     const pw = $('[data-pw]', el), title = $('[data-lg-title]', el), btn = $('[data-lg-btn]', el);
-    const save = $('[data-save]', el), saveT = $('[data-save-t]', el);
+    const save = $('[data-save]', el);
     let run = 0, pending = null;
     const ALPHA = 'abcdefghijkmnopqrstuvwxyzABCDEFGHJKLMNPQRSTUVWXYZ23456789';
     function generate() {
@@ -414,8 +414,7 @@
       email.textContent = ''; pass.textContent = '';
       [email, pass].forEach(f => f.classList.remove('focus', 'filled'));
       pop.classList.remove('show'); gen.classList.remove('show');
-      save.classList.remove('show', 'done');
-      saveT.textContent = 'Save password for orbit-supply.example?';
+      save.classList.remove('show');
       title.textContent = mode === 'new' ? 'Create an account' : 'Sign in';
       btn.textContent = mode === 'new' ? 'Create account' : 'Sign in';
       $$('[data-v]', el).forEach(b => b.classList.toggle('on', b.dataset.v === mode));
@@ -458,10 +457,7 @@
       await wait(400);
       if (my !== run) return;
       save.classList.add('show');
-      await until($('[data-save-btn]', el), 2000);
-      if (my !== run) return;
-      save.classList.add('done'); saveT.textContent = 'Saved to your Keychain';
-      await wait(1800);
+      await until($('[data-save-btn]', el), 3200);
       if (my === run) save.classList.remove('show');
     }
     $('[data-regen]', el).addEventListener('click', () => { pw.textContent = generate(); });

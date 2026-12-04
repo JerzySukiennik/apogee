@@ -335,7 +335,7 @@ input[type=range]::-moz-range-thumb{width:20px;height:20px;border:0;border-radiu
 .sv-b button{height:28px;padding:0 11px;border-radius:8px;font-size:12px;font-weight:600}
 .sv-b .ghost{color:var(--dim)}
 .sv-b .acc{background:var(--acc);color:#000}
-.savebar.done .sv-b{display:none}
+@media (max-width:1160px){.sv-b .never{display:none}}
 
 /* Voice demo */
 .voice-win{padding:0}

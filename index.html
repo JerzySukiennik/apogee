@@ -60,7 +60,7 @@
       <div class="dl" id="download" data-dl>
         <a class="chip" data-arch="arm64" href="https://github.com/JerzySukiennik/apogee/releases/latest/download/Apogee-Apple-Silicon.dmg">
           <svg class="chip-ic"><use href="#chip"/></svg>
-          <span class="chip-t"><b>Apple Silicon</b><small>M1 and newer · <span data-size="arm64">2.1 MB</span></small></span>
+          <span class="chip-t"><b>Apple Silicon</b><small>M1 and newer · <span data-size="arm64">2.2 MB</span></small></span>
           <svg class="chip-dl"><use href="#down"/></svg>
           <span class="chip-tag">Your Mac</span>
         </a>
@@ -71,7 +71,7 @@
           <span class="chip-tag">Your Mac</span>
         </a>
       </div>
-      <p class="dl-meta"><span data-dl-note>Version 0.5 · Free · macOS 14 Sonoma or later</span><span class="sep">·</span><a href="#install">How to open it</a></p>
+      <p class="dl-meta"><span data-dl-note>Version 0.5.1 · Free · macOS 14 Sonoma or later</span><span class="sep">·</span><a href="#install">How to open it</a></p>
       <details class="which">
         <summary>Which one do I need?</summary>
         <p>Open the Apple menu and choose About This Mac. If it says <b>Chip: Apple M1</b> or any other M chip, take Apple Silicon. If it says <b>Processor: Intel</b>, take Intel.</p>
@@ -277,10 +277,10 @@
       <div class="feat-text reveal">
         <p class="label" style="--c:var(--acc)">Passwords</p>
         <h3>Passwords that stay <em>on your Mac</em>.</h3>
-        <p>A vault in your macOS Keychain that fills logins, offers to save new ones after you sign in and makes strong passwords for new accounts. Bring your passwords and sign-ins from Chrome or Brave, import a CSV from the Passwords app, or export one back whenever you like.</p>
+        <p>A vault in your macOS Keychain that saves a login by itself when you sign in, offers your saved accounts in sign-in fields and makes strong passwords for new accounts. Bring your passwords over from Apple's Passwords app, from Chrome or Brave, or from a CSV file, and export them back whenever you like.</p>
         <ul class="ticks">
-          <li>Fills only on the exact site the password belongs to</li>
-          <li>Never for this site, when you'd rather it didn't ask</li>
+          <li>Fills only on the site the password belongs to</li>
+          <li>Undo and Never for this site on every saved notice</li>
           <li>Nothing leaves your Mac</li>
         </ul>
       </div>
@@ -309,8 +309,8 @@
           </div>
           <div class="savebar" data-save>
             <svg class="k"><use href="#key"/></svg>
-            <span class="sv-t" data-save-t>Save password for orbit-supply.example?</span>
-            <span class="sv-b"><button type="button" class="ghost">Never for this site</button><button type="button" class="acc" data-save-btn>Save</button></span>
+            <span class="sv-t">Saved the password for orbit-supply.example</span>
+            <span class="sv-b"><button type="button" class="ghost never">Never for this site</button><button type="button" class="ghost">Undo</button><button type="button" class="acc" data-save-btn>OK</button></span>
           </div>
         </div>
         <div class="tries" role="group" aria-label="Try passwords">
@@ -372,6 +372,16 @@
         <h2>Version 0.5, now with <em>Home</em>.</h2>
       </div>
       <div class="rels">
+        <article class="rel reveal">
+          <div class="rel-v"><b>0.5.1</b><span>Saved sign-ins</span></div>
+          <ul>
+            <li><b>Sign-ins save themselves.</b> Sign in or create an account and Apogee keeps the login without asking first. A notice shows what was saved, with Undo and Never for this site. A sign-in that fails is not saved.</li>
+            <li><b>Saved accounts in sign-in fields.</b> Click the email or password field and pick an account, also on pages that ask for the email first and the password on the next step. Typing narrows the list.</li>
+            <li>A strong password is offered only when you create an account, not on every password field.</li>
+            <li>A saved login fills on every address of its site, such as a separate sign-in address, and never on another site.</li>
+            <li><b>Import from Passwords</b> in Settings opens Apple's Passwords app, picks up the file you export and moves it to the Trash.</li>
+          </ul>
+        </article>
         <article class="rel reveal">
           <div class="rel-v"><b>0.5</b><span>Home and folders</span></div>
           <ul>
@@ -562,7 +572,7 @@
           <span class="chip-tag">Your Mac</span>
         </a>
       </div>
-      <p class="dl-meta"><span data-dl-note>Version 0.5 · Free · macOS 14 Sonoma or later</span></p>
+      <p class="dl-meta"><span data-dl-note>Version 0.5.1 · Free · macOS 14 Sonoma or later</span></p>
     </div>
   </section>
 </main>
